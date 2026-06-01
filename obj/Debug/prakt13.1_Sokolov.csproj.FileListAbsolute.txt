@@ -1,0 +1,8 @@
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prakt13.1_Sokolov\bin\Debug\prakt13.1_Sokolov.exe.config
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prakt13.1_Sokolov\bin\Debug\prakt13.1_Sokolov.exe
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prakt13.1_Sokolov\bin\Debug\prakt13.1_Sokolov.pdb
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prakt13.1_Sokolov\obj\Debug\prakt13.1_Sokolov.csproj.AssemblyReference.cache
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prakt13.1_Sokolov\obj\Debug\prakt13.1_Sokolov.csproj.CoreCompileInputs.cache
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prakt13.1_Sokolov\obj\Debug\prakt13.1_Sokolov.exe
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prakt13.1_Sokolov\obj\Debug\prakt13.1_Sokolov.pdb
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prakt13.1_Sokolov\obj\Debug\prakt13.1_Sokolov.exe.config

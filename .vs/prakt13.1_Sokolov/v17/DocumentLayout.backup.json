@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u041C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0421\u043E\u043A\u043E\u043B\u043E\u0432 \u0418\u0432\u0430\u043D \u041F\u0420-21 (2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440)\\\u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0438\u0437\u0430\u0446\u0438\u044F\\prakt13.1_Sokolov\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{05CEF60D-E8D7-4A2A-9024-4B054ED2ECC3}|prakt13.1_Sokolov.csproj|e:\\\u043C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0441\u043E\u043A\u043E\u043B\u043E\u0432 \u0438\u0432\u0430\u043D \u043F\u0440-21 (2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440)\\\u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0438\u0437\u0430\u0446\u0438\u044F\\prakt13.1_sokolov\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05CEF60D-E8D7-4A2A-9024-4B054ED2ECC3}|prakt13.1_Sokolov.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\\u041C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0421\u043E\u043A\u043E\u043B\u043E\u0432 \u0418\u0432\u0430\u043D \u041F\u0420-21 (2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440)\\\u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0438\u0437\u0430\u0446\u0438\u044F\\prakt13.1_Sokolov\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\\u041C\u0438\u0440\u043E\u0448\u043D\u0438\u0447\u0435\u043D\u043A\u043E\\\u0421\u043E\u043A\u043E\u043B\u043E\u0432 \u0418\u0432\u0430\u043D \u041F\u0420-21 (2-\u0439 \u0441\u0435\u043C\u0435\u0441\u0442\u0440)\\\u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0438\u0437\u0430\u0446\u0438\u044F\\prakt13.1_Sokolov\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwDQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T16:54:07.521Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
